@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Oakbridge Consultants Limited</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="nav-brand">Oakbridge Consultants</div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="page-header">
+            <h1>About Oakbridge Consultants Limited</h1>
+            <p>Professional Business Consultancy and Strategic Business Guidance</p>
+        </section>
+
+        <section id="company-background">
+            <h2>Company Background and Heritage</h2>
+            <p>Oakbridge Consultants Limited was established in 2014 to bring operational excellence and strategic clarity to growing Northern UK businesses. Based in Manchester and serving clients across the Midlands and North, we recognised that many successful businesses plateau because they lack systematic approaches to operations, strategy, or organisation.</p>
+            <p>We specialise in operational transformation and organisational development. We help businesses clarify their strategy, design operational systems that scale, develop leadership capability, implement change successfully, and create organisational cultures that drive performance. Our work combines strategic thinking with hands-on implementation support - we don't just recommend changes, we help businesses execute them successfully.</p>
+            <p>Since 2014, we have worked with over 180 UK businesses. Our clients include manufacturing companies, service providers, technology firms, and professional services businesses. We're particularly known for our ability to help established family businesses and founder-led companies transition from entrepreneurial to professional management structures. Our consultants average 18+ years experience in operational roles.</p>
+        </section>
+
+        <section id="company-values">
+            <h2>Our Core Values and Professional Philosophy</h2>
+            
+            <h3>Strategic Thinking and Business Focus</h3>
+            <p>We see our role as helping organizations develop and execute strategies that create sustainable competitive advantage and business success. Every recommendation we make is grounded in understanding your business model, competitive position, and strategic objectives. We measure success by whether we contribute to your actual business outcomes.</p>
+            
+            <h3>Professional Excellence</h3>
+            <p>Everything we do is grounded in professional standards and best practices. Our team members bring years of specialized experience in business strategy and operational management. We continuously invest in professional development to stay current with emerging approaches and industry trends. We take pride in delivering work that meets the highest standards of professional quality.</p>
+            
+            <h3>Compliance and Responsibility</h3>
+            <p>We take regulatory obligations and professional responsibility seriously - both for our own operations and when advising clients. We maintain compliance with all applicable legislation and encourage clients to do the same. We believe responsible business practices protect organizations and create the foundation for sustainable success.</p>
+            
+            <h3>Client-Focused Problem Solving</h3>
+            <p>Every business has unique circumstances, challenges, and objectives. We reject one-size-fits-all approaches in favor of tailored solutions developed through careful analysis of each client's specific situation. We invest time in understanding your business and developing recommendations specific to your context.</p>
+            
+            <h3>Transparency and Honesty</h3>
+            <p>We believe business relationships are built on trust and trust is built through honest communication. We are direct about what we can and cannot do, we provide realistic expectations about timelines and results, and we communicate clearly about what is working and what is not. We do not oversell our services or make promises we cannot keep.</p>
+        </section>
+
+        <section id="expertise-areas">
+            <h2>Areas of Professional Expertise</h2>
+            <p>Our team brings deep experience in business strategy, operational management, and organizational development for enterprises seeking sustainable growth. This includes extensive knowledge of business strategy development, competitive analysis, market research, operational design, change management, and implementation methodology.</p>
+            <p>We also bring deep knowledge of the regulatory environment affecting UK businesses. This includes data protection obligations under UK GDPR, consumer and employment legislation, company law requirements, and industry-specific regulations. We help clients navigate this regulatory landscape whilst remaining commercially viable.</p>
+        </section>
+
+        <section id="commitment-excellence">
+            <h2>Our Commitment to Excellence and Accountability</h2>
+            <p>We accept accountability for the strategic advice we provide and the work we perform. Before recommending any course of action, we carefully consider potential risks, downsides, and alternatives. We do not recommend approaches we would not use ourselves. If we identify that a challenge falls outside our expertise, we are transparent about that limitation.</p>
+            <p>Quality assurance is embedded throughout our work. We conduct thorough review and quality checks before delivering any output. We welcome client feedback and use it to continuously improve the quality and relevance of our services.</p>
+        </section>
+
+        <section id="contact-section">
+            <h2>Connect With Us</h2>
+            <p>To learn more about Oakbridge Consultants Limited and how we can help your organization succeed, please contact us directly:</p>
+            <div class="contact-details">
+                <p><strong>Telephone:</strong> <span id="phone-display"></span></p>
+                <p><strong>Email:</strong> <span id="email-display"></span></p>
+                <p><strong>Address:</strong> <span id="address-display"></span></p>
+            </div>
+            <p>We are available Monday to Friday, 9:00 AM to 5:30 PM GMT. Visit our <a href="contact.html">Contact page</a> to submit an enquiry or schedule a consultation.</p>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2024 Oakbridge Consultants Limited. All rights reserved. Registered in England and Wales.</p>
+            <p>Registered Address: 42 Oakbridge Court, Kingsway Business Park, Manchester, M19 2RJ, United Kingdom</p>
+            <p><a href="privacy.html">Privacy Policy</a> | <a href="terms.html">Terms and Conditions</a> | <a href="cookies.html">Cookie Policy</a> | <a href="legal.html">Legal Notice</a></p>
+        </div>
+    </footer>
+
+    <script src="config.js"></script>
+    <script>
+        document.getElementById('phone-display').textContent = BUSINESS_CONFIG.businessPhone;
+        document.getElementById('email-display').textContent = BUSINESS_CONFIG.businessEmail;
+        document.getElementById('address-display').textContent = BUSINESS_CONFIG.businessAddress;
+    </script>
+</body>
+</html>
